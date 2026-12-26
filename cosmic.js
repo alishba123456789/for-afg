@@ -5,14 +5,17 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Starfield with a slowly turning spiral galaxy
 function cxSky(canvas) {
   const c = canvas.getContext('2d');
-  const stars = Array.from({length: 260}, () => [Math.random()-.5, Math.random()-.5, Math.random()]);
-  const galaxy = Array.from({length: 1100}, (_, i) => {
+  const stars = Array.from({length: 140}, () => [Math.random()-.5, Math.random()-.5, Math.random()]);
+  const galaxy = Array.from({length: 500}, (_, i) => {
     const r = Math.random() ** .8, a = r*7 + (i%3)*2.094 + (Math.random()-.5)*.7;
     return [r, a];
   });
-  let t = 0;
-  (function draw() {
+  let t = 0, last = 0;
+  (function draw(now = 0) {
     requestAnimationFrame(draw);
+    // half the frame rate, and no drawing for the closed intro
+    if (now - last < 32 || canvas.closest('.is-leaving')) return;
+    last = now;
     const box = canvas.getBoundingClientRect();
     if (!box.width || box.bottom < 0 || box.top > innerHeight) return;
     const w = box.width|0, h = box.height|0;
@@ -104,6 +107,11 @@ wishes.forEach((wish, i) => {
   };
   $('cxStars').append(b);
 });
+
+// Load the song while the first screen is showing, so it starts on the tap
+const song = $('backgroundMusic');
+song.preload = 'auto';
+song.load();
 
 // Voice note
 const a = $('cxAudio'), music = $('backgroundMusic'), video = $('birthdayVideo');

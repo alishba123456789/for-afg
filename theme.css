@@ -19,3 +19,7 @@ body{background:transparent}
 .reason-inner{display:grid}
 .reason-front,.reason-back{position:relative;inset:auto;grid-area:1/1;min-width:0;padding:14px 10px}
 .reason-back p{font-size:1.15rem}
+
+/* lighter on phones */
+.paper-grain{display:none}
+.music-toggle{backdrop-filter:none}
