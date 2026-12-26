@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#01020a">
+  <meta name="description" content="A little birthday website made with love for Ahmad.">
+  <title>Happy Birthday, Ahmad ✦</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✨%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cosmic.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+
+<body>
+  <div id="lock" style="position:fixed;inset:0;z-index:99;background:#01020a;color:#fff;display:grid;place-content:center;gap:14px;text-align:center">
+  <p>Only for my jaan 🤍</p>
+  <input id="pw" type="password" placeholder="Password" style="padding:12px;font-size:16px">
+  <button type="button" style="padding:12px" onclick="if(pw.value.trim().toLowerCase()==='jaanu') lock.remove(); else { pw.value=''; pw.placeholder='Try again hehe'; }">Open</button>
+</div>
+  <div class="cx sky" aria-hidden="true"><canvas></canvas><div class="cx-nebula"></div></div>
+
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Falling rose petals over the whole page -->
+  <div class="rose-rain" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <!-- Cinematic opening -->
+  <section class="intro" id="intro" aria-label="Birthday surprise">
+    <div class="cx sky" aria-hidden="true"><canvas></canvas><div class="cx-nebula"></div></div>
+
+    <div class="intro-stars" aria-hidden="true">✦　·　✦　·　✧　·　✦　·　✦</div>
+
+    <div class="intro-note">
+      <p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+
+      <div class="intro-heart" aria-hidden="true">✦</div>
+
+      <h1>For you,<br><span>Ahmad.</span></h1>
+
+      <p class="intro-copy">
+        A little creativity<br>
+        made with a very full heart.
+      </p>
+
+      <button class="open-surprise" id="openSurprise" type="button">
+        Open your surprise <span aria-hidden="true">↗</span>
+      </button>
+
+      <p class="tiny-date">27 · 12 · 2026</p>
+    </div>
+
+    <span class="tape intro-tape" aria-hidden="true"></span>
+    <span class="doodle doodle-one" aria-hidden="true">✦</span>
+    <span class="doodle doodle-two" aria-hidden="true">✦</span>
+
+  </section>
+
+
+  <main id="mainContent" class="site-content" inert>
+
+    <header class="topbar">
+
+      <a class="wordmark" href="#top">
+        little love archive <span>✦</span>
+      </a>
+
+      <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+        <span class="music-icon" aria-hidden="true">♫</span>
+        <span id="musicLabel">Play our song</span>
+      </button>
+
+    </header>
+
+
+    <!-- Hero section -->
+    <section class="hero section-wrap" id="top">
+
+      <div class="hero-sticker sticker-star" aria-hidden="true">✳</div>
+
+      <p class="eyebrow">THE WORLD'S MOST AMAZING MAN</p>
+
+      <h2>
+        Happy 24th<br>
+        <em>Birthday, Ahmad Farooq Ghuman.</em>
+      </h2>
+
+      <p class="hero-subtitle">
+        Today is my favourite day i love you my handsome.
+      </p>
+
+      <div class="hero-polaroid">
+
+        <span class="tape" aria-hidden="true"></span>
+
+        <div class="memory-photo-frame" id="photoFrame">
+          <img
+            id="memoryPhoto"
+            src="assets/our-image.jpeg"
+            alt="Our only good picture"
+            class="memory-photo"
+            width="1600" height="900"
+            decoding="async"
+          >
+        </div>
+
+        <p>my favourite human</p>
+
+      </div>
+
+      <div class="scroll-cue">
+        KEEP SCROLLING <span>↓</span>
+      </div>
+
+    </section>
+
+
+    <!-- Video section -->
+    <section class="section-wrap movie-section" id="movie">
+
+      <div class="section-heading">
+        <span class="section-number">01 / THE MEMORIES</span>
+
+        <h2>
+          A little movie<br>
+          <em>of us.</em>
+        </h2>
+
+        <p>Press play. This one's for you.</p>
+      </div>
+
+      <div class="video-frame">
+
+        <span class="tape video-tape" aria-hidden="true"></span>
+
+        <div class="stage" id="stage">
+        <video id="birthdayVideo" controls playsinline preload="metadata">
+          <source src="assets/video/our-video.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+          <div class="curtain left" aria-hidden="true"></div>
+          <div class="curtain right" aria-hidden="true"></div>
+          <div class="valance" aria-hidden="true"></div>
+        </div>
+
+        <p class="handwritten video-caption">
+          all these moments and so many more to come inshallah ✦
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- 24 Reasons section -->
+    <section class="section-wrap reasons-section" id="reasons">
+
+      <div class="section-heading centered">
+
+        <span class="section-number">02 / THE BIG TWENTY-FOUR</span>
+
+        <h2>
+          24 reasons<br>
+          <em>you're my favourite.</em>
+        </h2>
+
+        <p>Tap each little note to turn it over.</p>
+
+      </div>
+
+      <div class="reasons-grid" id="reasonsGrid" aria-label="24 reasons I love you"></div>
+
+      <p class="grid-footnote handwritten">
+        P.S. I could've made a gazillion. Twenty-four cuz you're an old rat now next year i'll do 25.
+      </p>
+
+    </section>
+
+
+    <!-- Birthday letter -->
+    <section class="section-wrap letter-section" id="letter">
+
+      <div class="section-heading centered">
+
+        <span class="section-number">03 / SOMETHING FROM MY HEART TO YOURS</span>
+
+        <h2>
+          A letter,<br>
+          <em>sealed with love.</em>
+        </h2>
+
+        <p>There's a little note waiting for you my jaanuu.</p>
+
+      </div>
+
+      <div class="envelope-area">
+
+        <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-label="Open the birthday letter">
+
+          <span class="envelope-back"></span>
+
+          <span class="letter-paper">
+            <span class="letter-small">TO MY FAVOURITE PERSON</span>
+            <span class="letter-title">A little letter<br>for you ✦</span>
+            <span class="letter-hint">tap to open</span>
+          </span>
+
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">✦</span>
+
+        </button>
+
+
+        <article class="letter-content" id="letterContent" hidden>
+
+          <p class="letter-date handwritten">27 December 2026</p>
+
+          <h3>My dear Ahmad,</h3>
+
+          <p>
+            Happy birthday, my jaan! I wasn't able to write much on the custom letter because I was afraid your mom would read it, but hehehe, see, I can write here!
+          </p>
+
+          <p>
+            I love you yaar, I love each and everything about you. From you being possessive about me, to your corny ass brain, to you laughing at my topic changes, I adore each and everything about you!
+          </p>
+
+          <p>
+            You are the best thing that has ever happened to me, my first true love! I wish to spend my whole life with you. I want to have kids with you. I want to play with your hair while you rest your head on my lap. I want to hear your random office stories with a cup of tea or coffee. I want to try making food with you. I want to fight with you. I want to hug you in extreme happiness and in extreme pain.
+          </p>
+
+          <p>
+            I want you as my partner for life. I want you when we get old. I want you when we go for morning walks as the old couple. I want to spend every good and bad second with you.
+          </p>
+
+          <p>
+            You are genuinely an amazing human being. The way you care for me, the way you treat me, the way you think about others, the way you care for others, and honestly sooo much more (that you might have already read in the 24 reasons why you're my favourite).
+          </p>
+
+          <p>
+            Once again, happy birthday, jaan. I wish you everything, and me in your life, IA AMEEN. Next birthday, Inshallah, I'll be with you physically, IA IA. Take care, jaan. LOVE YOUUU!
+          </p>
+
+          <p class="handwritten letter-signoff">
+            Always cheering for you, ✦
+          </p>
+
+          <button class="close-letter" id="closeLetter" type="button">
+            Fold the letter
+          </button>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- Open when notes -->
+    <section class="section-wrap open-when">
+      <div class="section-heading centered">
+        <h2>Open when…</h2>
+        <p>Little notes for later days.</p>
+      </div>
+      <details><summary>you miss me</summary><p>BITCH, I AM HERE WITH YOU ALL THE TIME! Plus, your corniness is the reason we are a whole day away 😉 Love you, babe. Don't miss me. You are my jaanuuu, my handsome husband, you are my forever. I'll be with you soon, don't you worry! Muahh!</p></details>
+      <details><summary>you've had a bad day</summary><p>Come hereee, my love *hugs you tightly*. My jaan, my king, it's okay. Don't worry, my love, I'm with you. Inshallah sab theek ho jayega. Mere strong husband ne tension nahi leni. Main hamesha aap ke saath hoon, I promise.</p></details>
+      <details><summary>you need a smile</summary><p>LIPTON DI CHAH HAI? Mainu te bohot hai (hehehehehe). I love you, my cutuu, mere hero. Call me if you want to smile. My phone number: 03334284465, hehehe.</p></details>
+      <details><summary>you doubt yourself</summary><p>You better not doubt my husband! He's the smartest, most amazing man I have ever known. He is mine, all mine. He's sooo amazing that I can happily, most calmly, close my eyes and just follow him blindly, and I know I will be safe. In short, I trust him with my whole life.</p></details>
+    </section>
+
+
+    <section class="cx cx-hero" aria-label="Our universe">
+<div class="cx-body cx-seq" id="cxIntro"><p>Somewhere between billions of stars and endless galaxies…</p><p>There is one person whose existence makes this universe a little more special to me.</p><h2 class="cx-title">Somewhere in this universe, it’s you.</h2><div><button type="button" id="cxEnter">Enter our universe</button></div></div></section>
+<section class="cx cx-voice"><div class="cx-body"><h2>A Little Piece of Me, Whenever You Need It.</h2><p>Whenever the distance feels a little too much, whenever you miss me, or whenever you just need to hear my voice, here’s a little piece of me.</p></div>
+<div class="cx-wave" id="cxWave" aria-hidden="true"></div><input type="range" id="cxSeek" value="0" aria-label="Voice note progress"><p id="cxTime">0:00 / 0:00</p><div><button type="button" id="cxPlay">Play</button><button type="button" id="cxReplay">Replay</button></div><audio id="cxAudio" src="assets/voice-note.mp3" preload="metadata"></audio></section>
+
+<!-- Birthday finale -->
+    <section class="finale section-wrap">
+
+      <span class="finale-sparkle" aria-hidden="true">✧</span>
+
+      <p class="eyebrow">ONE LAST THING</p>
+
+      <h2>
+        Here's to 24,<br>
+        <em>and all that's ahead.</em>
+      </h2>
+
+      <div class="cake" role="img" aria-label="Birthday cake illustration">
+        <div class="flame"></div>
+        <div class="candle"></div>
+        <div class="icing"></div>
+        <div class="cake-top"></div>
+        <div class="cake-bottom"></div>
+      </div>
+
+      <button class="back-top" id="wish" type="button">Make a wish and blow ✨</button>
+
+      <p class="final-message handwritten">
+        May life be as kind to you<br>
+        as you make my world feel.
+      </p>
+
+      <p class="final-signature">
+        HAPPY BIRTHDAY, Ahmad <span>✦</span>
+      </p>
+
+      <button class="back-top" id="backTop" type="button">
+        Back to the beginning ↑
+      </button>
+
+    </section>
+
+
+    <footer>
+      made for my one and only <span>✦</span> · 27.12.2026
+    </footer>
+
+  </main>
+<div class="cx cx-overlay" id="cxOverlay" hidden role="dialog" aria-label="Space journey"><canvas></canvas><div class="cx-nebula"></div><button type="button" class="cx-close" id="cxClose">Close</button>
+<div class="cx-scroll" id="cxScroll">
+<div class="cx-body cx-scene cx-seq"><h3>Billions of galaxies. Trillions of stars. Countless possibilities.</h3><h3>An entire universe filled with things we may never even get to discover.</h3><h3>And somehow, in this enormous existence, I got to know you.</h3><h3>Out of everything this universe holds, you’re one of my favourite discoveries.</h3><div><button type="button" data-cx="3">Find your constellation</button></div></div>
+<div class="cx-body cx-scene" hidden><svg class="cx-svg" id="cxSvg" viewBox="0 0 100 48" role="img" aria-label="Constellation spelling AFG"></svg><h3>Every star has its own place in the universe.</h3><h3>And if I could name one constellation after someone, I’d choose you.</h3><button type="button" data-cx="4">24 stars, 24 wishes</button></div>
+<div class="cx-body cx-scene" hidden><h3>24 Stars, 24 Wishes</h3><p id="cxCount" aria-live="polite">Stars discovered: 0/24</p><div class="cx-stars" id="cxStars"></div><div class="cx-panel"><p id="cxWish" aria-live="polite">Touch a star.</p></div><button type="button" id="cxFinal" data-cx="5" disabled>See the final message</button></div>
+<div class="cx-body cx-scene cx-seq" hidden><p>24 stars. 24 wishes. One person I am endlessly grateful to have in my universe.</p><h3>Out of everything this universe holds, I’m really glad it gave me you.</h3><h2 class="cx-title">Happy 24th Birthday, Ahmad.</h2><p>Here’s to another year of discovering the world, chasing the impossible, reaching for the stars and becoming everything you’ve ever dreamed of.</p><p><em>Always somewhere in your corner.</em></p></div>
+</div></div>
+
+
+
+  <!-- Background music (no "loop" attribute: the script below loops from 1:14) -->
+  <audio id="backgroundMusic" preload="none">
+    <source src="assets/music/our-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+
+  <!-- 1) Photo fallback: tries other common file names if the first one fails -->
+  <script>
+    (function () {
+      var img = document.getElementById('memoryPhoto');
+      var frame = document.getElementById('photoFrame');
+      var tries = [
+        'assets/our-image.JPEG', 'assets/our-image.jpg', 'assets/our-image.JPG',
+        'assets/our-image.png', 'assets/images/our-image.jpeg', 'assets/images/our-image.jpg'
+      ];
+      img.addEventListener('error', function () {
+        if (tries.length) { img.src = tries.shift(); }
+        else { frame.classList.add('is-missing'); }
+      });
+    })();
+  </script>
+
+  <!-- 2) Song starts at 1:14 and loops from 1:14 until the end -->
+  <script>
+    (function () {
+      var START = 74; // 1:14 in seconds
+      var audio = document.getElementById('backgroundMusic');
+      audio.addEventListener('play', function () {
+        if (audio.currentTime < START) audio.currentTime = START;
+      });
+      audio.addEventListener('loadedmetadata', function () {
+        if (audio.currentTime < START && audio.paused) audio.currentTime = START;
+      });
+      audio.addEventListener('ended', function () {
+        audio.currentTime = START;
+        audio.play();
+      });
+    })();
+  </script>
+
+  <script src="script.js"></script>
+
+  <script src="cosmic.js"></script>
+</body>
+</html>

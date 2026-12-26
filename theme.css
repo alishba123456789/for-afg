@@ -1,0 +1,21 @@
+:root{--ink:#dfe6f5;--muted:#98a5c4;--rose:#e8cd8b;--rose-dark:#f3e0ae;--paper:rgba(7,11,26,.82);--card:rgba(10,15,33,.8);--cream:#01020a;--line:#35415f;--violet:#8d7a50}
+html{background:#01020a}
+body{background:transparent}
+.cx.sky{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.intro .cx.sky{z-index:0}
+.intro{background:#01020a}
+.intro::before,.intro::after{border-color:rgba(232,205,139,.18)}
+.rose-rain,.finale::before,.finale::after,.hero::before,.hero::after,.doodle,.reason-front::after{display:none}
+.cx.cx-hero,.cx.cx-voice,.finale,footer{background:transparent}
+.open-surprise,.music-toggle,.back-top,.close-letter{background:rgba(10,14,30,.75);border:1px solid #8d7a50;color:#f3e6c8;border-radius:0;box-shadow:none}
+.intro-note,.reason-front,.video-frame,.letter-content,.hero-polaroid,.open-when details{border-color:var(--line);box-shadow:0 0 35px rgba(80,120,210,.2)}
+.intro-note::before{border-color:#35415f}
+.reason-back{background:linear-gradient(150deg,#101a3d,#2b2118);border-color:#8d7a50}
+.tape{background:rgba(232,205,139,.3)}
+.envelope-back{background:#0a1028}.envelope-front{background:#141f43}.envelope-flap{background:#1d2a55}
+.wax-seal{background:#8d7a50;box-shadow:0 0 14px rgba(232,205,139,.5)}
+.cake-bottom{background:#1c2850}.cake-top{background:#46598c}
+/* let cards grow to fit long reasons */
+.reason-inner{display:grid}
+.reason-front,.reason-back{position:relative;inset:auto;grid-area:1/1;min-width:0;padding:14px 10px}
+.reason-back p{font-size:1.15rem}
